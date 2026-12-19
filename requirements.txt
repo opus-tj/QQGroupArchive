@@ -1,0 +1,14 @@
+# Web API and tests
+fastapi==0.168.3
+uvicorn==0.58.0
+pydantic==2.14.4
+starlette==1.11.1
+httpx==0.29.0
+pytest==9.2.0
+
+# Windows QQ 9.7.25 desktop automation runtime (existing exporter dependencies)
+pywinauto==0.6.9
+comtypes==1.4.15
+pywin32==312
+six==1.17.0
+Pillow==13.0.0

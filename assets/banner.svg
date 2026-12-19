@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="title desc">
+  <title id="title">QQGroupArchive</title>
+  <desc id="desc">Local-first QQ group message export and JSON API for Windows.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#101d3d"/><stop offset="1" stop-color="#173c67"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#65e6e2"/><stop offset="1" stop-color="#5b9cff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="300" rx="24" fill="url(#bg)"/>
+  <path d="M800 0H1280V300H950Z" fill="#122948" opacity=".72"/>
+  <circle cx="1067" cy="150" r="112" fill="none" stroke="#33577e" stroke-width="1.5"/>
+  <circle cx="1067" cy="150" r="86" fill="#153b5e" stroke="#416d94" stroke-width="1.5"/>
+  <g transform="translate(1005 95)" fill="none" stroke="url(#accent)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="112" height="78" rx="14"/>
+    <path d="M23 78v22l24-22 M22 25h67 M22 44h57 M22 63h39"/>
+    <rect x="67" y="66" width="60" height="49" rx="9" fill="#153b5e"/>
+    <path d="M84 91h26 M97 80v23"/>
+  </g>
+  <rect x="58" y="52" width="6" height="190" rx="3" fill="url(#accent)"/>
+  <text x="91" y="103" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" letter-spacing="3" font-weight="700" fill="#8bd9e8">WINDOWS · LOCAL FIRST</text>
+  <text x="88" y="167" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="61" font-weight="700" letter-spacing="-2" fill="#ffffff">QQGroupArchive</text>
+  <text x="93" y="210" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="25" fill="#c1d7e8">Native export. Structured messages. Your local archive.</text>
+</svg>

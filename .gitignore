@@ -1,0 +1,41 @@
+# Runtime secrets and per-user configuration
+api_config.json
+api_config.*.json
+!api_config.example.json
+.env
+.env.*
+
+# Local data: exported chat logs, task artifacts, caches, databases
+data/
+qq_export_probe/
+qq_probe/
+*.txt
+!requirements.txt
+*.log
+*.sqlite
+*.db
+*.zst
+
+# Python / test tooling
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+.venv/
+.venv_*/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Editors and operating-system artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
